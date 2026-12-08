@@ -113,11 +113,12 @@ const processSteps = [
 
 export default function HomePage() {
   const clonesIncUrl = "https://geco-games-studios-ltd.itch.io/clones-inc"
+  const legendsUrl = "https://geco-games-studios-ltd.itch.io/legends-of-alkebulan"
   const inshimuDiscordUrl = process.env.NEXT_PUBLIC_INSHIMU_DISCORD_URL || "https://discord.com/invite/gecogamesstudios"
 
   return (
     <div className="bg-slate-50 text-slate-950 dark:bg-slate-950 dark:text-white">
-      <HomeSlider clonesIncUrl={clonesIncUrl} discordUrl={inshimuDiscordUrl} />
+      <HomeSlider clonesIncUrl={clonesIncUrl} discordUrl={inshimuDiscordUrl} legendsUrl={legendsUrl} />
 
       <section id="clones-inc" aria-labelledby="clones-inc-heading" className="bg-violet-50 px-6 py-20 dark:bg-slate-900 lg:px-8">
         <div className="container mx-auto">
