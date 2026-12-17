@@ -10,6 +10,7 @@ export default function AboutPage() {
     { name: "Joseph Mwaba", role: "Lead Senior Developer", initials: "JM" },
     { name: "Maxson Shilukukwa", role: "Business Strategist", initials: "MS", image: "/team/maxson-shilukukwa.jpeg" },
     { name: "Mapalo Kayange", role: "Quality Assurance", initials: "MK", image: "/team/mapalo-kayange.jpeg" },
+    { name: "Ruth Muzyamba", role: "Quality Assurance", initials: "RM", image: "/team/ruth-muzyamba.jpeg" },
   ]
 
   const milestones = [
